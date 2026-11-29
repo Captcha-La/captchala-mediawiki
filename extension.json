@@ -1,0 +1,68 @@
+{
+	"name": "Captchala",
+	"version": "1.0.0",
+	"author": [
+		"CaptchaLa"
+	],
+	"url": "https://www.mediawiki.org/wiki/Extension:Captchala",
+	"descriptionmsg": "captchala-desc",
+	"namemsg": "captchala-extensionname",
+	"license-name": "GPL-2.0-or-later",
+	"type": "antispam",
+	"requires": {
+		"MediaWiki": ">= 1.43.0",
+		"extensions": {
+			"ConfirmEdit": ">= 1.6.0"
+		}
+	},
+	"AutoloadNamespaces": {
+		"MediaWiki\\Extension\\Captchala\\": "includes/"
+	},
+	"MessagesDirs": {
+		"Captchala": [
+			"i18n"
+		]
+	},
+	"ServiceWiringFiles": [
+		"includes/ServiceWiring.php"
+	],
+	"ExtensionFunctions": [
+		"MediaWiki\\Extension\\Captchala\\Hooks::onExtensionFunctions"
+	],
+	"load_composer_autoloader": true,
+	"config": {
+		"CaptchalaAppKey": {
+			"value": "",
+			"description": "CaptchaLa App Key from https://dash.captcha.la/. Required."
+		},
+		"CaptchalaAppSecret": {
+			"value": "",
+			"description": "CaptchaLa App Secret. Server-side only — never expose."
+		},
+		"CaptchalaProduct": {
+			"value": "bind",
+			"description": "Widget mode: popup | float | embed | bind. Defaults to bind for action-button forms."
+		},
+		"CaptchalaLang": {
+			"value": "auto",
+			"description": "BCP-47 language tag (e.g. ja, pt-BR) or 'auto' to follow the visitor's browser locale."
+		},
+		"CaptchalaTriggers": {
+			"value": [
+				"createaccount",
+				"edit",
+				"addurl",
+				"sendemail"
+			],
+			"description": "ConfirmEdit triggers protected by CaptchaLa. Mirrors $wgCaptchaTriggers semantics."
+		},
+		"CaptchalaSkipUserGroups": {
+			"value": [
+				"sysop",
+				"autoconfirmed"
+			],
+			"description": "User groups that bypass the CAPTCHA challenge."
+		}
+	},
+	"manifest_version": 2
+}

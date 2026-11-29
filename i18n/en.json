@@ -1,0 +1,35 @@
+{
+	"@metadata": {
+		"authors": [
+			"CaptchaLa"
+		]
+	},
+	"captchala-extensionname": "Captchala",
+	"captchala-desc": "Privacy-friendly anti-bot CAPTCHA powered by [https://captcha.la/ CaptchaLa]. Integrates as a ConfirmEdit driver.",
+	"captchala-form-label": "Please complete the security check below to continue.",
+	"captchala-app-key-label": "App Key",
+	"captchala-app-key-help": "Find this in your CaptchaLa dashboard. Required.",
+	"captchala-app-secret-label": "App Secret",
+	"captchala-app-secret-help": "Server-side only. Never expose to the browser.",
+	"captchala-product-label": "Widget mode",
+	"captchala-product-help": "popup, float, embed, or bind. Defaults to bind for action buttons.",
+	"captchala-lang-label": "Language",
+	"captchala-lang-help": "BCP-47 tag (e.g. ja, pt-BR) or 'auto' to follow the visitor's browser.",
+	"captchala-error-generic": "CAPTCHA verification did not pass. Please try again.",
+	"captchala-error-validate-failed": "CAPTCHA verification did not pass. Please try again.",
+	"captchala-error-token-consumed": "CAPTCHA token already used. Please refresh and try again.",
+	"captchala-error-token-expired": "CAPTCHA token expired. Please refresh and try again.",
+	"captchala-error-service-unavailable": "CAPTCHA service is temporarily unavailable. Please try again shortly.",
+	"captchala-error-rate-limit": "Too many CAPTCHA attempts. Please wait a moment.",
+	"captchala-error-config-missing": "CAPTCHA is not configured for this site. Contact a site administrator.",
+	"captchala-error-issue-failed": "Could not start the CAPTCHA challenge. Please refresh the page.",
+	"captchala-powered-by": "Protected by CaptchaLa",
+	"captchala-help": "Complete the security check to continue.",
+	"captchala-apihelp-param-token": "Pass token from the CaptchaLa widget.",
+	"captchala-edit": "To protect the wiki against automated edit spam, please complete the security check below:",
+	"captchala-addurl": "Your edit includes new external links. To protect the wiki against automated spam, please complete the security check below:",
+	"captchala-badlogin": "To protect the wiki against automated password cracking, please complete the security check below:",
+	"captchala-createaccount": "To protect the wiki against automated account creation, please complete the security check below:",
+	"captchala-create": "To create the page, please complete the security check below:",
+	"captchala-sendemail": "To protect the wiki against automated spamming, please complete the security check below:"
+}

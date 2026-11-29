@@ -1,0 +1,35 @@
+{
+	"@metadata": {
+		"authors": [
+			"CaptchaLa"
+		]
+	},
+	"captchala-extensionname": "Name of the extension as shown in Special:Version. Should not be translated — it is the brand name.",
+	"captchala-desc": "{{desc|name=Captchala|url=https://www.mediawiki.org/wiki/Extension:Captchala}}\nShort description shown on Special:Version.",
+	"captchala-form-label": "Visible label rendered above the embedded CAPTCHA widget on edit / signup / email-user / external-link forms. One short imperative sentence.",
+	"captchala-app-key-label": "Settings field label for the public App Key configured at https://dash.captcha.la/.",
+	"captchala-app-key-help": "Help text under {{msg-mw|captchala-app-key-label}}.",
+	"captchala-app-secret-label": "Settings field label for the App Secret. Server-side credential, never exposed to the browser.",
+	"captchala-app-secret-help": "Help text under {{msg-mw|captchala-app-secret-label}}.",
+	"captchala-product-label": "Settings field label for the widget rendering mode (popup / float / embed / bind).",
+	"captchala-product-help": "Help text under {{msg-mw|captchala-product-label}}.",
+	"captchala-lang-label": "Settings field label for the widget language override.",
+	"captchala-lang-help": "Help text under {{msg-mw|captchala-lang-label}}. Mentions BCP-47 codes and the special value 'auto'.",
+	"captchala-error-generic": "Generic fallback shown to the end user when CAPTCHA verification fails for an unknown reason.",
+	"captchala-error-validate-failed": "Shown when the server-side validate() call returns valid=false. Wording mirrors {{msg-mw|captchala-error-generic}} on purpose — never expose backend error codes.",
+	"captchala-error-token-consumed": "Shown when the backend reports the token has already been used. Suggests refreshing the page.",
+	"captchala-error-token-expired": "Shown when the backend reports the token's TTL has elapsed.",
+	"captchala-error-service-unavailable": "Shown when the validate() HTTP call fails (network / 5xx). Reassures the user it is temporary.",
+	"captchala-error-rate-limit": "Shown when the backend reports the user has hit the per-IP rate limit.",
+	"captchala-error-config-missing": "Shown to the end user when the site operator forgot to configure $wgCaptchalaAppKey.",
+	"captchala-error-issue-failed": "Shown when the upfront server_token issue call fails before the widget can render.",
+	"captchala-powered-by": "Subtle attribution shown under the widget. Optional in CSS.",
+	"captchala-help": "Help text for the CAPTCHA field on the account creation / login forms.",
+	"captchala-apihelp-param-token": "{{doc-apihelp-param|description=the CaptchaLa pass token}}",
+	"captchala-edit": "Message above the CAPTCHA on the edit form.",
+	"captchala-addurl": "Message above the CAPTCHA when an edit adds external links.",
+	"captchala-badlogin": "Message above the CAPTCHA on the login form after failed attempts.",
+	"captchala-createaccount": "Message above the CAPTCHA on the account creation form.",
+	"captchala-create": "Message above the CAPTCHA when creating a page.",
+	"captchala-sendemail": "Message above the CAPTCHA on Special:EmailUser."
+}
